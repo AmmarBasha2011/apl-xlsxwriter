@@ -1,0 +1,20 @@
+{
+  "name": "xlsxwriter",
+  "package": "xlsxwriter",
+  "version": "1.0.0",
+  "title": "مكتبة xlsxwriter — كتابة ملفات إكسل للغة APL",
+  "description": "كتابة ملفات إكسل. كلمات عربية للغة APL تلف حزمة xlsxwriter.",
+  "entry": "xlsxwriter_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "xlsxwriter"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "xlsxwriter"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-xlsxwriter"
+}
